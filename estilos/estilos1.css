@@ -1,0 +1,220 @@
+
+body{
+    margin: 0;
+    font-family: fantasy;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(78deg, #0B1D3A, #123A6D, #1F5F9B, #3A86C6, #74B9FF);
+    background-repeat: no-repeat;
+    background-size: 400% 400%;
+    animation: moverFondo 10s ease infinite;
+}
+    @keyframes moverFondo {
+        0%{
+            background-position: 0% 50%;
+        }
+        50%{
+            background-position: 100% 50%;
+        }
+        100%{
+            background-position: 0% 50%;
+        }
+    }
+.contenedor{
+    background-color: #457B9D;
+    border-radius: 10px;
+    width: 80%;
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 8vh 10fr 5vh;
+    grid-template-areas: "titulo titulo titulo menu"
+                         "cont cont cont cont"
+                         "footer footer footer footer";
+    border: 5px #000000 solid;
+    margin: 10px;
+}
+.titulo{
+    background: linear-gradient(black, #E63946 );
+    grid-area: titulo; 
+    font-size: 20px;
+    font-style: italic;
+}
+.titulo-epico {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 5rem;              
+    letter-spacing: 3px;          
+    text-transform: uppercase;   
+    text-align: center;
+    color: white;
+    text-shadow: 
+        0 0 10px rgba(255,255,255,0.7),
+        0 0 20px rgba(0,150,255,0.8),
+        0 0 40px rgba(0,150,255,1);
+}
+.menu{
+    background: linear-gradient(black, #0B2545);
+    grid-area: menu;
+}
+.contenido{
+    background: linear-gradient(rgba(255, 255, 255, 0.514), #000f41);
+    grid-area: cont;
+    color: aliceblue;
+}
+.img-carousel {
+  height: 400px;
+  object-fit: cover;
+}
+
+.img-galeria {
+  height: 220px;
+  object-fit: cover;
+}
+.carousel img {
+  width: 100%;
+  height: 600px;   
+  object-fit: cover;  
+}
+.img-galeria {
+  width: 100%;
+  height: 250px;    
+  object-fit: cover;   
+}
+.img-perso {
+  width: 100%;
+  height: 600px;    
+  object-fit: cover;   
+}
+.pie{
+    background: linear-gradient(black, #A8DADC);
+    grid-area: footer;
+}
+.pie-epico {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;              
+    letter-spacing: 3px;          
+    text-transform: uppercase;   
+    text-align: center;
+    color: #123A6D;
+    text-shadow: 
+        0 0 10px rgba(255,255,255,0.7),
+        0 0 20px rgba(0,150,255,0.8),
+        0 0 40px rgba(0,150,255,1);
+}
+
+@media screen and (max-width: 576px) {
+.contenedor{
+    width: 95%;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas: 
+        "titulo"
+        "menu"
+        "cont"
+        "footer";
+}
+.titulo-epico{
+    font-size: 2rem;
+}
+.img-carousel{
+    height: 200px;
+}
+.carousel img{
+    height: 250px;
+}
+.img-galeria{
+    height: 150px;
+}
+.img-perso{
+    height: 250px;
+}
+.pie-epico{
+    font-size: 1.5rem;
+}
+}
+
+
+@media screen and (min-width: 577px) and (max-width: 1023px) {
+.contenedor{
+    width: 90%;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    grid-template-areas: 
+        "titulo titulo"
+        "menu menu"
+        "cont cont"
+        "footer footer";
+}
+.titulo-epico{
+    font-size: 3rem;
+}
+.img-carousel{
+    height: 300px;
+}
+.carousel img{
+    height: 350px;
+}
+.img-galeria{
+    height: 180px;
+}
+.img-perso{
+    height: 350px;
+}
+.pie-epico{
+    font-size: 2rem;
+}
+}
+
+
+@media screen and (min-width: 1024px) and (max-width: 1439px) {
+.contenedor{
+    width: 85%;
+}
+.titulo-epico{
+    font-size: 4rem;
+}
+.img-carousel{
+    height: 350px;
+}
+.carousel img{
+    height: 500px;
+}
+.img-galeria{
+    height: 220px;
+}
+.img-perso{
+    height: 500px;
+}
+.pie-epico{
+    font-size: 2.5rem;
+}
+}
+
+
+@media screen and (min-width: 1440px) {
+.contenedor{
+    width: 75%;
+}
+.titulo-epico{
+    font-size: 5rem;
+}
+.img-carousel{
+    height: 400px;
+}
+.carousel img{
+    height: 600px;
+}
+.img-galeria{
+    height: 250px;
+}
+.img-perso{
+    height: 600px;
+}
+.pie-epico{
+    font-size: 3rem;
+}
+}
+ 
